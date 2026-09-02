@@ -1,0 +1,35 @@
+[build-system]
+requires = ["setuptools>=69", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "leangrpo"
+version = "0.1.0"
+description = "Recompute-free execution paths for diffusion GRPO training"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "Apache-2.0"}
+authors = [{name = "LeanGRPO Contributors"}]
+dependencies = []
+
+[project.optional-dependencies]
+test = ["pytest>=8", "ruff>=0.6", "torch==2.7.0", "ml-collections==1.1.0"]
+
+[tool.setuptools.packages.find]
+include = ["leangrpo*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra"
+pythonpath = ["."]
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP"]
+
+[tool.ruff.lint.per-file-ignores]
+"integrations/dancegrpo/fastvideo/train_grpo_wan_2_1.py" = ["E501"]
+"integrations/dancegrpo/fastvideo/wan_training/*.py" = ["E501"]

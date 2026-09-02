@@ -1,0 +1,16 @@
+# Versions used by the exported Wan training path.
+torch==2.7.0
+torchvision==0.22.0
+diffusers==0.34.0
+transformers==4.52.4
+accelerate==1.7.0
+peft==0.17.0
+numpy==1.26.4
+einops==0.8.0
+opencv-python==4.11.0.86
+pillow==10.4.0
+safetensors==0.5.3
+sentencepiece==0.2.0
+wandb==0.20.1
+hpsv2==1.2.0
+tqdm>=4.66,<5

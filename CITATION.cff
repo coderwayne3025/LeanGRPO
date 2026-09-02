@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+title: LeanGRPO
+message: Please cite the LeanGRPO paper and the relevant upstream integration.
+type: software
+version: 0.1.0
+license: Apache-2.0
+authors:
+  - name: LeanGRPO Contributors
