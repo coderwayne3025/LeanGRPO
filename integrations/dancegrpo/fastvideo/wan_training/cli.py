@@ -12,8 +12,7 @@
 
 import argparse
 
-from .runtime import WAN_DEFAULT_LORA_TARGET_MODULES
-from .trainer import main
+from .constants import WAN_DEFAULT_LORA_TARGET_MODULES
 
 
 def run():
@@ -439,4 +438,11 @@ def run():
         parser.error("One of --eta or --noise_level must be provided.")
     if args.eta is None:
         args.eta = args.noise_level
+
+    from diffusers.utils import check_min_version
+
+    check_min_version("0.31.0")
+
+    from .trainer import main
+
     main(args)

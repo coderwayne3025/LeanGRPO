@@ -9,12 +9,7 @@
 #
 # This modified file is released under the same license.
 
-from diffusers.utils import check_min_version
-
 from fastvideo.wan_training.cli import run
-
-check_min_version("0.31.0")
-
 
 if __name__ == "__main__":
     run()
